@@ -10,21 +10,21 @@
     },
     "19446111": {
       "online": false,
-      "pickup": true,
-      "statut": "SoldOutOnline / InStock",
-      "vu": "2026-12-10T10:55:40-05:00"
+      "pickup": false,
+      "statut": "SoldOutOnline / NotAvailable",
+      "vu": "2026-12-11T02:56:48-05:00"
     },
     "19446112": {
       "online": false,
-      "pickup": true,
-      "statut": "SoldOutOnline / InStock",
-      "vu": "2026-12-10T10:55:40-05:00"
+      "pickup": false,
+      "statut": "SoldOutOnline / NotAvailable",
+      "vu": "2026-12-11T02:56:48-05:00"
     },
     "19492009": {
       "online": false,
       "pickup": false,
-      "statut": "SoldOutOnline / OutOfStock",
-      "vu": "2026-11-27T19:11:10-05:00"
+      "statut": "SoldOutOnline / NotAvailable",
+      "vu": "2026-12-11T02:56:48-05:00"
     }
   }
 }
